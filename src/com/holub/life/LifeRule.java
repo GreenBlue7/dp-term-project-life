@@ -1,8 +1,8 @@
 package com.holub.life;
 
 /**
- * Decides whether a cell is alive in the next generation. Each constant
- * is one rule, written as a plain formula.
+ * Birth and survival rules. Each constant gives a cell's next state
+ * from its current state and its number of live neighbors.
  *
  * <p>Pattern: Strategy. Each constant is a strategy; Resident is the context.
  */

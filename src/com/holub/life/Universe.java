@@ -125,7 +125,7 @@ public class Universe extends JPanel
 	}
 
 	/** Advances the grid by one generation and repaints what changed.
-	 *  @return true if any cell changed.
+	 *  @return true if at least one cell was born or died.
 	 */
 	public boolean nextGeneration() {
 		boolean changed = outermostCell.figureNextState(

@@ -38,7 +38,7 @@ final class GridFixture {
         return this;
     }
 
-    /** Advances one generation the same way the clock listener in Universe does. */
+    /** Advances one generation the same way Universe.nextGeneration() does. */
     boolean step() {
         Cell d = Cell.DUMMY;
         return grid.figureNextState(d, d, d, d, d, d, d, d) && grid.transition();

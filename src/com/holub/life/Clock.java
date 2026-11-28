@@ -83,7 +83,7 @@ public class Clock
 
 	/** Force the clock to "tick," even if it's not time for
 	 *  a tick. Useful for forcing a tick when the clock is
-	 *  stopped. (Life uses this for single stepping.)
+	 *  stopped. (Tests use this to tick by hand.)
 	 */
 	public void tick()
 	{	publisher.publish
